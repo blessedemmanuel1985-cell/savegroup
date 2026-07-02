@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SaveGroup Admin System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sidebar">
+<h2>💰 SaveGroup</h2>
+<a>Dashboard</a><a>Members</a><a>Deposits</a><a>Loans</a>
+<a>Repayments</a><a>Weekly Giveaway</a><a>Reports</a><a>Settings</a>
+</div>
+
+<div class="main">
+<header>
+<h1>Admin Dashboard</h1>
+<p>Administrator Control Center</p>
+</header>
+
+<div class="cards">
+<div>Total Members<h2 id="members">0</h2></div>
+<div>Total Savings<h2 id="savings">$0</h2></div>
+<div>Active Loans<h2 id="loans">0</h2></div>
+<div>Loan Balance<h2 id="balance">$0</h2></div>
+</div>
+
+<section>
+<h2>Add Member</h2>
+<input id="name" placeholder="Member name">
+<button onclick="addMember()">Add</button>
+<table id="memberTable">
+<tr><th>Name</th><th>Savings</th><th>Loan</th></tr>
+</table>
+</section>
+
+<section>
+<h2>Deposit</h2>
+<input id="depositMember" placeholder="Member">
+<input id="depositAmount" placeholder="Amount">
+<button onclick="deposit()">Save Deposit</button>
+</section>
+
+<section>
+<h2>Loan Management</h2>
+<input id="loanMember" placeholder="Member">
+<input id="loanAmount" placeholder="Loan amount">
+<button onclick="giveLoan()">Approve Loan</button>
+</section>
+
+<section>
+<h2>Weekly Giveaway</h2>
+<button onclick="giveaway()">Run Giveaway</button>
+<p id="winner"></p>
+</section>
+
+<section>
+<h2>Reports</h2>
+<button onclick="report()">Generate Summary</button>
+<pre id="report"></pre>
+</section>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+body{margin:0;font-family:Arial;background:#f4f6f9}
+.sidebar{position:fixed;width:230px;height:100vh;background:#166534;color:white;padding:20px}
+.sidebar a{display:block;padding:12px;color:white}
+.main{margin-left:270px;padding:20px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cards div,section,header{background:white;padding:20px;border-radius:10px;margin-bottom:20px}
+input,button{padding:10px;margin:5px}
+button{background:#166534;color:white;border:0;border-radius:5px}
+table{width:100%}td,th{padding:10px;border-bottom:1px solid #ddd}
